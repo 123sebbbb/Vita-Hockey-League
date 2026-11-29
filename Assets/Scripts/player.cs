@@ -5,6 +5,16 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class player : MonoBehaviour
 {
+    [Header("Control State")]
+    public bool isControlled = true;
+
+    [Header("Input Axes & Buttons")]
+    public string moveHorizontalAxis = "Left Stick Horizontal";
+    public string moveVerticalAxis = "Left Stick Vertical";
+    public string fallbackHorizontalAxis = "Horizontal";
+    public string fallbackVerticalAxis = "Vertical";
+    public string shootButtonName = "Circle";
+
     [Header("Speed Settings")]
     [Tooltip("Maximum top speed achievable.")]
     public float maxSpeed = 15f;
@@ -55,6 +65,11 @@ public class player : MonoBehaviour
     [SerializeField]
     private TextMeshProUGUI speedTextUI;
 
+    public Vector3 CurrentHeading
+    {
+        get { return currentHeading; }
+    }
+
     // Internal state variables
     private Rigidbody rb;
     private Vector3 currentHeading = Vector3.forward;
@@ -90,19 +105,21 @@ public class player : MonoBehaviour
 
     void Update()
     {
-        float x = Input.GetAxisRaw("Horizontal");
-        float z = Input.GetAxisRaw("Vertical");
+        float x = isControlled ? GetMoveAxis(moveHorizontalAxis, fallbackHorizontalAxis) : 0f;
+        float z = isControlled ? GetMoveAxis(moveVerticalAxis, fallbackVerticalAxis) : 0f;
 
         Vector3 rawInput = new Vector3(x, 0f, z);
 
-        if (rawInput.sqrMagnitude > 0.01f)
+        if (isControlled && rawInput.sqrMagnitude > 0.01f)
         {
-            // Calculate input direction relative to camera
             Vector3 inputDir;
             if (mainCamera != null)
             {
-                Vector3 camForward = Vector3.Scale(mainCamera.transform.forward, new Vector3(1, 0, 1)).normalized;
-                Vector3 camRight = Vector3.Scale(mainCamera.transform.right, new Vector3(1, 0, 1)).normalized;
+                Vector3 camForward = mainCamera.transform.forward;
+                camForward.y = 0f;
+                camForward.Normalize();
+
+                Vector3 camRight = Vector3.Cross(Vector3.up, camForward).normalized;
                 inputDir = (camForward * z + camRight * x).normalized;
             }
             else
@@ -110,10 +127,9 @@ public class player : MonoBehaviour
                 inputDir = rawInput.normalized;
             }
 
-            // Returns exact angle difference between 0 and 180 degrees
             float angleDifference = Vector3.Angle(currentHeading, inputDir);
 
-            // 1) 180 REVERSAL TRIGGER: Instantly locks speed to reversalMinSpeed (3) in original direction
+            // 1) 180 REVERSAL TRIGGER
             if (!isReversing && angleDifference > reversalAngleThreshold && speed > reversalMinSpeed)
             {
                 speed = reversalMinSpeed;
@@ -125,12 +141,12 @@ public class player : MonoBehaviour
                 }
                 resetHeadingCoroutine = StartCoroutine(ResetHeadingAfterDelay(inputDir, reversalResetDelay));
             }
-            // 0) INSTANT SNAP FROM STANDSTILL (Blocked during reversal delay)
+            // 0) INSTANT SNAP FROM STANDSTILL
             else if (!isReversing && speed < instantSnapSpeedThreshold)
             {
                 currentHeading = inputDir;
             }
-            // 2) SHARP TURN: Edge-cutting turn
+            // 2) SHARP TURN
             else if (!isReversing && angleDifference > sharpTurnAngleThreshold)
             {
                 float turnDegreesPerSecond = turnSpeed * 360f * sharpTurnSpeedMultiplier;
@@ -139,14 +155,14 @@ public class player : MonoBehaviour
                 speed -= turnDecay * Time.deltaTime * sharpTurnDecayMultiplier;
                 speed = Mathf.Max(speed, 0f);
             }
-            // 3) NORMAL TURN: Smooth cruising turn
+            // 3) NORMAL TURN
             else if (!isReversing)
             {
                 float turnDegreesPerSecond = turnSpeed * 360f;
                 currentHeading = Vector3.RotateTowards(currentHeading, inputDir, turnDegreesPerSecond * Mathf.Deg2Rad * Time.deltaTime, 0f).normalized;
             }
 
-            // ACCELERATION PHASE (Blocked while executing a 180 reversal delay)
+            // ACCELERATION PHASE
             if (!isReversing && angleDifference <= reversalAngleThreshold)
             {
                 if (speed < burstSpeedThreshold)
@@ -165,7 +181,18 @@ public class player : MonoBehaviour
         }
         else
         {
-            // Gliding phase: Coast along current heading when no input is provided
+            // Stop reversal coroutine if control was handed away mid-reversal
+            if (!isControlled && isReversing)
+            {
+                isReversing = false;
+                if (resetHeadingCoroutine != null)
+                {
+                    StopCoroutine(resetHeadingCoroutine);
+                    resetHeadingCoroutine = null;
+                }
+            }
+
+            // Gliding phase: Coast along current heading when no input is provided or not controlled
             if (speed > 0f)
             {
                 speed -= glideDecay * Time.deltaTime;
@@ -185,13 +212,57 @@ public class player : MonoBehaviour
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * visualRotationSpeed);
         }
 
-        // Optimized UI update
-        Vector3 horizontalVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
-        int currentSpeedKMH = Mathf.RoundToInt(horizontalVelocity.magnitude);
-        if (currentSpeedKMH != lastSpeedKMH)
+        // Only update the speed UI for the currently controlled player
+        if (isControlled)
         {
-            SetSpeedText(string.Format("{0} KM/H", currentSpeedKMH));
-            lastSpeedKMH = currentSpeedKMH;
+            Vector3 horizontalVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
+            int currentSpeedKMH = Mathf.RoundToInt(horizontalVelocity.magnitude);
+            if (currentSpeedKMH != lastSpeedKMH)
+            {
+                SetSpeedText(string.Format("{0} KM/H", currentSpeedKMH));
+                lastSpeedKMH = currentSpeedKMH;
+            }
+        }
+    }
+
+    public bool PressedShootButton()
+    {
+        return isControlled && SafeGetButtonDown(shootButtonName);
+    }
+
+    private float GetMoveAxis(string primaryName, string fallbackName)
+    {
+        float val = SafeGetAxisRaw(primaryName);
+        if (Mathf.Abs(val) < 0.01f && !string.IsNullOrEmpty(fallbackName))
+        {
+            val = SafeGetAxisRaw(fallbackName);
+        }
+        return val;
+    }
+
+    private float SafeGetAxisRaw(string axisName)
+    {
+        if (string.IsNullOrEmpty(axisName)) return 0f;
+        try
+        {
+            return Input.GetAxisRaw(axisName);
+        }
+        catch
+        {
+            return 0f;
+        }
+    }
+
+    private bool SafeGetButtonDown(string buttonName)
+    {
+        if (string.IsNullOrEmpty(buttonName)) return false;
+        try
+        {
+            return Input.GetButtonDown(buttonName);
+        }
+        catch
+        {
+            return false;
         }
     }
 
@@ -199,7 +270,6 @@ public class player : MonoBehaviour
     {
         yield return new WaitForSeconds(delay);
 
-        // Snap heading to new direction and lock speed at reversalMinSpeed in the new direction
         currentHeading = dir;
         speed = reversalMinSpeed;
 

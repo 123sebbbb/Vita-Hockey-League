@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Generated using SpeedTree tools -->
+<Materials Count="1" Mesh="Tree2.fbx" FlipOpacity="0">
+	<Material ID="5" Name="EasternRedbud_bark_1_2_Mat" TwoSided="0" UserData="" VertexOpacity="1">
+		<Map Name="Color" File="EasternRedbud_bark_1_2.png" />
+		<Map Name="Normal" File="EasternRedbud_bark_1_2_Normal.png" />
+		<Map Name="Gloss" File="EasternRedbud_bark_1_2_Gloss.png" />
+		<Map Name="Specular" ColorR="0.75" ColorG="0.75" ColorB="0.75" />
+		<Map Name="AO" File="EasternRedbud_bark_1_2_AO.png" />
+		<Map Name="Custom" ColorR="0" ColorG="0" ColorB="0" />
+	</Material>
+</Materials>

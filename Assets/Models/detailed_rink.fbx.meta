@@ -1,0 +1,1117 @@
+fileFormatVersion: 2
+guid: b5a9bb2cd36ef25449c61b3c76a4b124
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: bench
+    100002: bench.001
+    100004: bench.002
+    100006: bench.003
+    100008: boards
+    100010: boards_horizontal
+    100012: boards_support
+    100014: boards_vertical
+    100016: Box001
+    100018: Box034
+    100020: Camera
+    100022: cone
+    100024: cone.001
+    100026: cone.002
+    100028: cone.003
+    100030: //RootNode
+    100032: door_handle
+    100034: door_handle2
+    100036: glass
+    100038: glass_vertical
+    100040: Ice
+    100042: ice hockey puck
+    100044: ice hockey puck1
+    100046: ice hockey puck2
+    100048: ice hockey puck3
+    100050: lamp
+    100052: lamp.001
+    100054: lamp.002
+    100056: lamp.003
+    100058: lamp.004
+    100060: lamp.005
+    100062: lamp.006
+    100064: lamp.007
+    100066: Light
+    100068: net1
+    100070: net1_2
+    100072: net1_3
+    100074: net1_4
+    100076: net2
+    100078: net2_2
+    100080: net2_3
+    100082: net2_4
+    100084: package006
+    100086: package007
+    100088: package008
+    100090: package009
+    100092: Plane021
+    100094: railings1
+    100096: railings2
+    100098: seat_floor1
+    100100: seat_floor2
+    100102: seats1
+    100104: seats2
+    100106: Snow_ground
+    100108: stick1
+    100110: stick10
+    100112: stick11
+    100114: stick12
+    100116: stick13
+    100118: stick14
+    100120: stick15
+    100122: stick16
+    100124: stick17
+    100126: stick18
+    100128: stick19
+    100130: stick2
+    100132: stick20
+    100134: stick21
+    100136: stick22
+    100138: stick23
+    100140: stick24
+    100142: stick25
+    100144: stick3
+    100146: stick4
+    100148: stick5
+    100150: stick6
+    100152: stick7
+    100154: stick8
+    100156: stick9
+    100158: stick_holder1
+    100160: stick_holder1_side
+    100162: stick_holder2
+    100164: support1
+    100166: support2
+    100168: Trash006
+    100170: Trash007
+    100172: Trash008
+    100174: Trash009
+    100176: door_handle.001
+    100178: goal_frame1
+    100180: goal_frame1.001
+    100182: goal_frame1.002
+    100184: goal_frame2
+    100186: goal_frame2.001
+    100188: goal_frame2.002
+    100190: ice
+    100192: net
+    100194: net.001
+    100196: railings
+    100198: railings.001
+    100200: seats
+    100202: seats.001
+    100204: seats_floor
+    100206: seats_floor.001
+    100208: seats_part
+    100210: seats_part.001
+    100212: seats_support
+    100214: seats_support.001
+    100216: stick
+    100218: stick.001
+    100220: stick.002
+    100222: stick.003
+    100224: stick.004
+    100226: stick.005
+    100228: stick.006
+    100230: stick.007
+    100232: stick.008
+    100234: stick.009
+    100236: stick.010
+    100238: stick.011
+    100240: stick.012
+    100242: stick.013
+    100244: stick.014
+    100246: stick.015
+    100248: stick.016
+    100250: stick.017
+    100252: stick.018
+    100254: stick.019
+    100256: stick.020
+    100258: stick.021
+    100260: stick.022
+    100262: stick.023
+    100264: stick.024
+    100266: stick_holder
+    100268: stick_holder.001
+    100270: stick_holder_side
+    100272: stick_holder_side.001
+    100274: trash_bag
+    100276: trash_bag.001
+    100278: trash_bag.002
+    100280: trash_bag.003
+    100282: trashcan
+    100284: trashcan.001
+    100286: trashcan.002
+    100288: trashcan.003
+    400000: bench
+    400002: bench.001
+    400004: bench.002
+    400006: bench.003
+    400008: boards
+    400010: boards_horizontal
+    400012: boards_support
+    400014: boards_vertical
+    400016: Box001
+    400018: Box034
+    400020: Camera
+    400022: cone
+    400024: cone.001
+    400026: cone.002
+    400028: cone.003
+    400030: //RootNode
+    400032: door_handle
+    400034: door_handle2
+    400036: glass
+    400038: glass_vertical
+    400040: Ice
+    400042: ice hockey puck
+    400044: ice hockey puck1
+    400046: ice hockey puck2
+    400048: ice hockey puck3
+    400050: lamp
+    400052: lamp.001
+    400054: lamp.002
+    400056: lamp.003
+    400058: lamp.004
+    400060: lamp.005
+    400062: lamp.006
+    400064: lamp.007
+    400066: Light
+    400068: net1
+    400070: net1_2
+    400072: net1_3
+    400074: net1_4
+    400076: net2
+    400078: net2_2
+    400080: net2_3
+    400082: net2_4
+    400084: package006
+    400086: package007
+    400088: package008
+    400090: package009
+    400092: Plane021
+    400094: railings1
+    400096: railings2
+    400098: seat_floor1
+    400100: seat_floor2
+    400102: seats1
+    400104: seats2
+    400106: Snow_ground
+    400108: stick1
+    400110: stick10
+    400112: stick11
+    400114: stick12
+    400116: stick13
+    400118: stick14
+    400120: stick15
+    400122: stick16
+    400124: stick17
+    400126: stick18
+    400128: stick19
+    400130: stick2
+    400132: stick20
+    400134: stick21
+    400136: stick22
+    400138: stick23
+    400140: stick24
+    400142: stick25
+    400144: stick3
+    400146: stick4
+    400148: stick5
+    400150: stick6
+    400152: stick7
+    400154: stick8
+    400156: stick9
+    400158: stick_holder1
+    400160: stick_holder1_side
+    400162: stick_holder2
+    400164: support1
+    400166: support2
+    400168: Trash006
+    400170: Trash007
+    400172: Trash008
+    400174: Trash009
+    400176: door_handle.001
+    400178: goal_frame1
+    400180: goal_frame1.001
+    400182: goal_frame1.002
+    400184: goal_frame2
+    400186: goal_frame2.001
+    400188: goal_frame2.002
+    400190: ice
+    400192: net
+    400194: net.001
+    400196: railings
+    400198: railings.001
+    400200: seats
+    400202: seats.001
+    400204: seats_floor
+    400206: seats_floor.001
+    400208: seats_part
+    400210: seats_part.001
+    400212: seats_support
+    400214: seats_support.001
+    400216: stick
+    400218: stick.001
+    400220: stick.002
+    400222: stick.003
+    400224: stick.004
+    400226: stick.005
+    400228: stick.006
+    400230: stick.007
+    400232: stick.008
+    400234: stick.009
+    400236: stick.010
+    400238: stick.011
+    400240: stick.012
+    400242: stick.013
+    400244: stick.014
+    400246: stick.015
+    400248: stick.016
+    400250: stick.017
+    400252: stick.018
+    400254: stick.019
+    400256: stick.020
+    400258: stick.021
+    400260: stick.022
+    400262: stick.023
+    400264: stick.024
+    400266: stick_holder
+    400268: stick_holder.001
+    400270: stick_holder_side
+    400272: stick_holder_side.001
+    400274: trash_bag
+    400276: trash_bag.001
+    400278: trash_bag.002
+    400280: trash_bag.003
+    400282: trashcan
+    400284: trashcan.001
+    400286: trashcan.002
+    400288: trashcan.003
+    2000000: Camera
+    2100000: metall_black
+    2100002: Pole_h
+    2100004: Blue mat_stoika
+    2100006: snow_ground
+    2100008: 07 - Default
+    2100010: vray black_painted
+    2100012: vray wood
+    2100014: white mat
+    2100016: metall_
+    2100018: Conus
+    2100020: Rabica
+    2100022: shaiba
+    2100024: metall_zabor
+    2100026: 'Material #19'
+    2100028: Setka_v
+    2100030: Red_metall
+    2100032: kanat
+    2100034: tkan
+    2100036: 08 - Default
+    2100038: Blackmat_stoika
+    2100040: KL1
+    2100042: KL4.001
+    2100044: KL3
+    2100046: KL4
+    2100048: Kl5
+    2100050: white mat_stoika
+    2100052: snow_ground.001
+    2100054: vray black_painted.001
+    2100056: vray wood.001
+    2100058: white mat.001
+    2100060: metall_.001
+    2100062: Conus.001
+    2100064: Rabica.001
+    2100066: tkan.001
+    2100068: Red_metall.001
+    2100070: kanat.001
+    2100072: Pole_h.001
+    2100074: shaiba.001
+    2100076: metall_zabor.001
+    2100078: 'Material #19.001'
+    2100080: Setka_v.001
+    2100082: metall_black.001
+    2100084: Blackmat_stoika.001
+    2100086: KL1.001
+    2100088: Kl5.001
+    2100090: KL4.003
+    2100092: KL3.001
+    2100094: KL4.002
+    2100096: white mat_stoika.001
+    2100098: Blue mat_stoika.001
+    2100100: 08 - Default.001
+    2100102: 07 - Default.001
+    2300000: bench
+    2300002: bench.001
+    2300004: bench.002
+    2300006: bench.003
+    2300008: boards
+    2300010: boards_horizontal
+    2300012: boards_support
+    2300014: boards_vertical
+    2300016: Box001
+    2300018: Box034
+    2300020: cone
+    2300022: cone.001
+    2300024: cone.002
+    2300026: cone.003
+    2300028: door_handle
+    2300030: door_handle2
+    2300032: glass
+    2300034: glass_vertical
+    2300036: Ice
+    2300038: ice hockey puck
+    2300040: ice hockey puck1
+    2300042: ice hockey puck2
+    2300044: ice hockey puck3
+    2300046: lamp
+    2300048: lamp.001
+    2300050: lamp.002
+    2300052: lamp.003
+    2300054: lamp.004
+    2300056: lamp.005
+    2300058: lamp.006
+    2300060: lamp.007
+    2300062: net1
+    2300064: net1_2
+    2300066: net1_3
+    2300068: net1_4
+    2300070: net2
+    2300072: net2_2
+    2300074: net2_3
+    2300076: net2_4
+    2300078: package006
+    2300080: package007
+    2300082: package008
+    2300084: package009
+    2300086: Plane021
+    2300088: railings1
+    2300090: railings2
+    2300092: seat_floor1
+    2300094: seat_floor2
+    2300096: seats1
+    2300098: seats2
+    2300100: Snow_ground
+    2300102: stick1
+    2300104: stick10
+    2300106: stick11
+    2300108: stick12
+    2300110: stick13
+    2300112: stick14
+    2300114: stick15
+    2300116: stick16
+    2300118: stick17
+    2300120: stick18
+    2300122: stick19
+    2300124: stick2
+    2300126: stick20
+    2300128: stick21
+    2300130: stick22
+    2300132: stick23
+    2300134: stick24
+    2300136: stick25
+    2300138: stick3
+    2300140: stick4
+    2300142: stick5
+    2300144: stick6
+    2300146: stick7
+    2300148: stick8
+    2300150: stick9
+    2300152: stick_holder1
+    2300154: stick_holder1_side
+    2300156: stick_holder2
+    2300158: support1
+    2300160: support2
+    2300162: Trash006
+    2300164: Trash007
+    2300166: Trash008
+    2300168: Trash009
+    2300170: door_handle.001
+    2300172: goal_frame1
+    2300174: goal_frame1.001
+    2300176: goal_frame1.002
+    2300178: goal_frame2
+    2300180: goal_frame2.001
+    2300182: goal_frame2.002
+    2300184: ice
+    2300186: net
+    2300188: net.001
+    2300190: railings
+    2300192: railings.001
+    2300194: seats
+    2300196: seats.001
+    2300198: seats_floor
+    2300200: seats_floor.001
+    2300202: seats_part
+    2300204: seats_part.001
+    2300206: seats_support
+    2300208: seats_support.001
+    2300210: stick
+    2300212: stick.001
+    2300214: stick.002
+    2300216: stick.003
+    2300218: stick.004
+    2300220: stick.005
+    2300222: stick.006
+    2300224: stick.007
+    2300226: stick.008
+    2300228: stick.009
+    2300230: stick.010
+    2300232: stick.011
+    2300234: stick.012
+    2300236: stick.013
+    2300238: stick.014
+    2300240: stick.015
+    2300242: stick.016
+    2300244: stick.017
+    2300246: stick.018
+    2300248: stick.019
+    2300250: stick.020
+    2300252: stick.021
+    2300254: stick.022
+    2300256: stick.023
+    2300258: stick.024
+    2300260: stick_holder
+    2300262: stick_holder.001
+    2300264: stick_holder_side
+    2300266: stick_holder_side.001
+    2300268: trash_bag
+    2300270: trash_bag.001
+    2300272: trash_bag.002
+    2300274: trash_bag.003
+    2300276: trashcan
+    2300278: trashcan.001
+    2300280: trashcan.002
+    2300282: trashcan.003
+    3300000: bench
+    3300002: bench.001
+    3300004: bench.002
+    3300006: bench.003
+    3300008: boards
+    3300010: boards_horizontal
+    3300012: boards_support
+    3300014: boards_vertical
+    3300016: Box001
+    3300018: Box034
+    3300020: cone
+    3300022: cone.001
+    3300024: cone.002
+    3300026: cone.003
+    3300028: door_handle
+    3300030: door_handle2
+    3300032: glass
+    3300034: glass_vertical
+    3300036: Ice
+    3300038: ice hockey puck
+    3300040: ice hockey puck1
+    3300042: ice hockey puck2
+    3300044: ice hockey puck3
+    3300046: lamp
+    3300048: lamp.001
+    3300050: lamp.002
+    3300052: lamp.003
+    3300054: lamp.004
+    3300056: lamp.005
+    3300058: lamp.006
+    3300060: lamp.007
+    3300062: net1
+    3300064: net1_2
+    3300066: net1_3
+    3300068: net1_4
+    3300070: net2
+    3300072: net2_2
+    3300074: net2_3
+    3300076: net2_4
+    3300078: package006
+    3300080: package007
+    3300082: package008
+    3300084: package009
+    3300086: Plane021
+    3300088: railings1
+    3300090: railings2
+    3300092: seat_floor1
+    3300094: seat_floor2
+    3300096: seats1
+    3300098: seats2
+    3300100: Snow_ground
+    3300102: stick1
+    3300104: stick10
+    3300106: stick11
+    3300108: stick12
+    3300110: stick13
+    3300112: stick14
+    3300114: stick15
+    3300116: stick16
+    3300118: stick17
+    3300120: stick18
+    3300122: stick19
+    3300124: stick2
+    3300126: stick20
+    3300128: stick21
+    3300130: stick22
+    3300132: stick23
+    3300134: stick24
+    3300136: stick25
+    3300138: stick3
+    3300140: stick4
+    3300142: stick5
+    3300144: stick6
+    3300146: stick7
+    3300148: stick8
+    3300150: stick9
+    3300152: stick_holder1
+    3300154: stick_holder1_side
+    3300156: stick_holder2
+    3300158: support1
+    3300160: support2
+    3300162: Trash006
+    3300164: Trash007
+    3300166: Trash008
+    3300168: Trash009
+    3300170: door_handle.001
+    3300172: goal_frame1
+    3300174: goal_frame1.001
+    3300176: goal_frame1.002
+    3300178: goal_frame2
+    3300180: goal_frame2.001
+    3300182: goal_frame2.002
+    3300184: ice
+    3300186: net
+    3300188: net.001
+    3300190: railings
+    3300192: railings.001
+    3300194: seats
+    3300196: seats.001
+    3300198: seats_floor
+    3300200: seats_floor.001
+    3300202: seats_part
+    3300204: seats_part.001
+    3300206: seats_support
+    3300208: seats_support.001
+    3300210: stick
+    3300212: stick.001
+    3300214: stick.002
+    3300216: stick.003
+    3300218: stick.004
+    3300220: stick.005
+    3300222: stick.006
+    3300224: stick.007
+    3300226: stick.008
+    3300228: stick.009
+    3300230: stick.010
+    3300232: stick.011
+    3300234: stick.012
+    3300236: stick.013
+    3300238: stick.014
+    3300240: stick.015
+    3300242: stick.016
+    3300244: stick.017
+    3300246: stick.018
+    3300248: stick.019
+    3300250: stick.020
+    3300252: stick.021
+    3300254: stick.022
+    3300256: stick.023
+    3300258: stick.024
+    3300260: stick_holder
+    3300262: stick_holder.001
+    3300264: stick_holder_side
+    3300266: stick_holder_side.001
+    3300268: trash_bag
+    3300270: trash_bag.001
+    3300272: trash_bag.002
+    3300274: trash_bag.003
+    3300276: trashcan
+    3300278: trashcan.001
+    3300280: trashcan.002
+    3300282: trashcan.003
+    4300000: Box001
+    4300002: Box034
+    4300004: Ice
+    4300006: Plane021
+    4300008: Snow_ground
+    4300010: Trash006
+    4300012: Trash007
+    4300014: Trash008
+    4300016: Trash009
+    4300018: bench
+    4300020: bench.001
+    4300022: bench.002
+    4300024: bench.003
+    4300026: boards
+    4300028: boards_horizontal
+    4300030: boards_support
+    4300032: boards_vertical
+    4300034: cone
+    4300036: cone.001
+    4300038: cone.002
+    4300040: cone.003
+    4300042: door_handle
+    4300044: door_handle2
+    4300046: glass
+    4300048: glass_vertical
+    4300050: ice hockey puck
+    4300052: ice hockey puck1
+    4300054: ice hockey puck2
+    4300056: ice hockey puck3
+    4300058: lamp
+    4300060: lamp.001
+    4300062: lamp.002
+    4300064: lamp.003
+    4300066: lamp.004
+    4300068: lamp.005
+    4300070: lamp.006
+    4300072: lamp.007
+    4300074: net1
+    4300076: net1_2
+    4300078: net1_3
+    4300080: net1_4
+    4300082: net2
+    4300084: net2_2
+    4300086: net2_3
+    4300088: net2_4
+    4300090: package006
+    4300092: package007
+    4300094: package008
+    4300096: package009
+    4300098: railings1
+    4300100: railings2
+    4300102: seat_floor1
+    4300104: seat_floor2
+    4300106: seats1
+    4300108: seats2
+    4300110: stick1
+    4300112: stick10
+    4300114: stick11
+    4300116: stick12
+    4300118: stick13
+    4300120: stick14
+    4300122: stick15
+    4300124: stick16
+    4300126: stick17
+    4300128: stick18
+    4300130: stick19
+    4300132: stick2
+    4300134: stick20
+    4300136: stick21
+    4300138: stick22
+    4300140: stick23
+    4300142: stick24
+    4300144: stick25
+    4300146: stick3
+    4300148: stick4
+    4300150: stick5
+    4300152: stick6
+    4300154: stick7
+    4300156: stick8
+    4300158: stick9
+    4300160: stick_holder1
+    4300162: stick_holder1_side
+    4300164: stick_holder2
+    4300166: support1
+    4300168: support2
+    4300170: door_handle.001
+    4300172: goal_frame1
+    4300174: goal_frame1.001
+    4300176: goal_frame1.002
+    4300178: goal_frame2
+    4300180: goal_frame2.001
+    4300182: goal_frame2.002
+    4300184: ice
+    4300186: net
+    4300188: net.001
+    4300190: railings
+    4300192: railings.001
+    4300194: seats
+    4300196: seats.001
+    4300198: seats_floor
+    4300200: seats_floor.001
+    4300202: seats_part
+    4300204: seats_part.001
+    4300206: seats_support
+    4300208: seats_support.001
+    4300210: stick
+    4300212: stick.001
+    4300214: stick.002
+    4300216: stick.003
+    4300218: stick.004
+    4300220: stick.005
+    4300222: stick.006
+    4300224: stick.007
+    4300226: stick.008
+    4300228: stick.009
+    4300230: stick.010
+    4300232: stick.011
+    4300234: stick.012
+    4300236: stick.013
+    4300238: stick.014
+    4300240: stick.015
+    4300242: stick.016
+    4300244: stick.017
+    4300246: stick.018
+    4300248: stick.019
+    4300250: stick.020
+    4300252: stick.021
+    4300254: stick.022
+    4300256: stick.023
+    4300258: stick.024
+    4300260: stick_holder
+    4300262: stick_holder.001
+    4300264: stick_holder_side
+    4300266: stick_holder_side.001
+    4300268: trash_bag
+    4300270: trash_bag.001
+    4300272: trash_bag.002
+    4300274: trash_bag.003
+    4300276: trashcan
+    4300278: trashcan.001
+    4300280: trashcan.002
+    4300282: trashcan.003
+    10800000: Light
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 07 - Default
+    second: {fileID: 2100000, guid: c8de6d9119023b24b8615392b6c7a7e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 07 - Default.001
+    second: {fileID: 2100000, guid: 62b1f1c965239984bbc583879169971e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 08 - Default
+    second: {fileID: 2100000, guid: d0bc9ac9b9e78214aaa14b4a41c99d7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 08 - Default.001
+    second: {fileID: 2100000, guid: 1c5c3e7650d4fba46aadd4bf8862b26b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blackmat_stoika
+    second: {fileID: 2100000, guid: e02c81d0d80c82a458bee733269e7667, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blackmat_stoika.001
+    second: {fileID: 2100000, guid: 82bde74fe86349847828a7c8b499b95f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue mat_stoika
+    second: {fileID: 2100000, guid: ec2fd38411991ff48a5a1c6d071a52bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue mat_stoika.001
+    second: {fileID: 2100000, guid: db30afa090d94d94d836b54e8211a326, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Conus
+    second: {fileID: 2100000, guid: 3385b98ca95cf1e43b4c1915eab28198, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Conus.001
+    second: {fileID: 2100000, guid: faff25542fe731343af2b3ba6cb69480, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL1
+    second: {fileID: 2100000, guid: c64c80a9f038ad843b9ac98da526f6d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL1.001
+    second: {fileID: 2100000, guid: 6a6451857dcf472488a87275bbee3070, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL3
+    second: {fileID: 2100000, guid: 86dca46fc020ed247b192225d04d214f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL3.001
+    second: {fileID: 2100000, guid: 245d1f7146c26d441b6c79d6ea348953, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL4
+    second: {fileID: 2100000, guid: 4142133889e10274a9afce514191181c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL4.001
+    second: {fileID: 2100000, guid: 55178a6ecedf0e34e9dec20b9cd9fc38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL4.002
+    second: {fileID: 2100000, guid: b6834c2261a620548919943d44bdef57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KL4.003
+    second: {fileID: 2100000, guid: 3e7bc119fdd0ec048ace11899b8898d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Kl5
+    second: {fileID: 2100000, guid: c13f21a21cd028248ae4f08f64837d0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Kl5.001
+    second: {fileID: 2100000, guid: 9de4851d296842640b18e973f26ae4d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material #19'
+    second: {fileID: 2100000, guid: 6edf8d187b25dee40ac34ce4147c34c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material #19.001'
+    second: {fileID: 2100000, guid: 941b02f8733e0a44abc822ab2b9808e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pole_h
+    second: {fileID: 2100000, guid: faa96ef213303f04e838180d05e4ceb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pole_h.001
+    second: {fileID: 2100000, guid: dd0bd96908d312648acff7321c1fa8fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rabica
+    second: {fileID: 2100000, guid: 760067d1fdb3bd747a822f3ce009cb00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rabica.001
+    second: {fileID: 2100000, guid: 1f9618ebf994e9b4eb8c7f6f95688473, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red_metall
+    second: {fileID: 2100000, guid: e4cc93e2d08fd6248a5c91ff6a298a5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red_metall.001
+    second: {fileID: 2100000, guid: 2266547fe77bb3e4eb6686d90fa7b8a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Setka_v
+    second: {fileID: 2100000, guid: 1e674531f003ca143afcca67dc7169a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Setka_v.001
+    second: {fileID: 2100000, guid: 89218e9d9966b1341b8159ae821b7206, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: kanat
+    second: {fileID: 2100000, guid: 6226f5a518346214e89280e48bb7590b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: kanat.001
+    second: {fileID: 2100000, guid: 06fc1c818be45844ba16ab321649f378, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_
+    second: {fileID: 2100000, guid: 8599e854ee23ed6468c4fd02a4f9a091, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_.001
+    second: {fileID: 2100000, guid: 35db821601ba6b44b9a89e62a365df57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_black
+    second: {fileID: 2100000, guid: b84bab22345780043876238bad68bf60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_black.001
+    second: {fileID: 2100000, guid: 58b06d1881eb675408fe8665aede63c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_zabor
+    second: {fileID: 2100000, guid: 29a250c6865552147a79501bdde26ea7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metall_zabor.001
+    second: {fileID: 2100000, guid: 68464065167bca24b85e1ef5190b7f20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shaiba
+    second: {fileID: 2100000, guid: a03aa7ad0779c8740bd3c57b65e763b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shaiba.001
+    second: {fileID: 2100000, guid: e79623a061eaa2640988fdda01bad89c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: snow_ground
+    second: {fileID: 2100000, guid: 368812f3ea24648429aa172df81ec355, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: snow_ground.001
+    second: {fileID: 2100000, guid: 0fb5d12499ff9354787f41a5bdff8a5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tkan
+    second: {fileID: 2100000, guid: 099369a0028b02a43bcc4eb1e2002eab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tkan.001
+    second: {fileID: 2100000, guid: 7802d8f9a03ed7442afe37d39556c25b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vray black_painted
+    second: {fileID: 2100000, guid: 83aee77105cccc3448711cf1e4430fed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vray black_painted.001
+    second: {fileID: 2100000, guid: eba650cbb732f0b47b43e47d872e7e68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vray wood
+    second: {fileID: 2100000, guid: 7aa9a6555fcd3cd4193a7891e63edeb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vray wood.001
+    second: {fileID: 2100000, guid: 0c9ec0d506796fc4f8176ee85e85103c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white mat
+    second: {fileID: 2100000, guid: c9621581086751948b45432d6d6df368, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white mat.001
+    second: {fileID: 2100000, guid: f622b441b0008964aa1002b59b23739a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white mat_stoika
+    second: {fileID: 2100000, guid: b839e7093e1027b4b993aee7e945e3e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white mat_stoika.001
+    second: {fileID: 2100000, guid: 0e9ff754c1c801e4d93f1d677565d0f1, type: 2}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

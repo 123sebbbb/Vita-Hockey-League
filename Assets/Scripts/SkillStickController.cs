@@ -2,6 +2,9 @@
 
 public class SkillStickController : MonoBehaviour
 {
+    [Header("Ownership")]
+    public player ownerPlayer;
+
     [Header("Range & Feel")]
     public float maxSwingAngle = 55f;
     public float maxReachForward = 0.3f;
@@ -9,12 +12,27 @@ public class SkillStickController : MonoBehaviour
     public float maxSideShift = 0.25f;
     public float smoothSpeed = 16f;
     public bool isLeftHanded = false;
+#if UNITY_PSP2
+    public bool invertVitaVertical = false;
+#endif
+
+    [Header("Input Axes")]
+    public string horizontalAxis = "Right Stick Horizontal";
+    public string verticalAxis = "Right Stick Vertical";
 
     [Header("PC Fallback (when Right Stick axis is unused)")]
     public bool allowArrowKeysFallback = true;
 
     private Vector3 startLocalPos;
     private Quaternion startLocalRot;
+
+    void Awake()
+    {
+        if (ownerPlayer == null)
+        {
+            ownerPlayer = GetComponentInParent<player>();
+        }
+    }
 
     void Start()
     {
@@ -24,8 +42,22 @@ public class SkillStickController : MonoBehaviour
 
     void Update()
     {
-        float stickX = SafeGetAxis("RightStickHorizontal");
-        float stickY = SafeGetAxis("RightStickVertical");
+        if (ownerPlayer != null && !ownerPlayer.isControlled)
+        {
+            transform.localRotation = Quaternion.Slerp(transform.localRotation, startLocalRot, Time.deltaTime * smoothSpeed);
+            transform.localPosition = Vector3.Lerp(transform.localPosition, startLocalPos, Time.deltaTime * smoothSpeed);
+            return;
+        }
+
+        float stickX = SafeGetAxis(horizontalAxis);
+        float stickY = SafeGetAxis(verticalAxis);
+
+#if UNITY_PSP2
+        if (invertVitaVertical)
+        {
+            stickY = -stickY;
+        }
+#endif
 
         if (allowArrowKeysFallback && Mathf.Abs(stickX) < 0.01f && Mathf.Abs(stickY) < 0.01f)
         {
@@ -52,6 +84,11 @@ public class SkillStickController : MonoBehaviour
 
     private float SafeGetAxis(string axisName)
     {
+        if (string.IsNullOrEmpty(axisName))
+        {
+            return 0f;
+        }
+
         try
         {
             return Input.GetAxis(axisName);

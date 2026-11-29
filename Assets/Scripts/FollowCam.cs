@@ -2,26 +2,65 @@ using UnityEngine;
 
 public class FollowCam : MonoBehaviour
 {
-    [Header("Target to Follow")]
+    [Header("Targets")]
     public Transform playerTarget;
+    public Transform puckTarget;
 
-    [Header("Broadcast Camera Settings")]
-    public Vector3 offset = new Vector3(0f, 25f, -25f);
-    public float followSpeed = 5f;
+    [Header("Camera Mode Toggle (Vita Select)")]
+    public bool followPuck = false;
+    public string selectButtonName = "Select";
+    public KeyCode vitaSelectButtonFallback = KeyCode.JoystickButton6;
+    public bool allowEditorToggleKey = true;
+    public KeyCode editorToggleKey = KeyCode.C;
 
-    // Fixed rotation angles (45 degrees tilt looking down the ice)
+    [Header("Follow Settings")]
+    public Vector3 offset = new Vector3(0f, 12f, -10f);
+    public float smoothSpeed = 8f;
 
-
-    private void LateUpdate()
+    void Awake()
     {
-        if (playerTarget == null) return;
+        if (puckTarget == null)
+        {
+            GameObject puckObj = GameObject.Find("ice hockey puck");
+            if (puckObj != null)
+            {
+                puckTarget = puckObj.transform;
+            }
+        }
+    }
 
-        // Calculate position relative to player
-        Vector3 targetPosition = playerTarget.position + offset;
+    void Update()
+    {
+        bool pressedToggle = SafeGetButtonDown(selectButtonName) ||
+                             Input.GetKeyDown(vitaSelectButtonFallback) ||
+                             (allowEditorToggleKey && Input.GetKeyDown(editorToggleKey));
 
-        // Smoothly interpolate position
-        transform.position = Vector3.Lerp(transform.position, targetPosition, Time.deltaTime * followSpeed);
+        if (pressedToggle)
+        {
+            followPuck = !followPuck;
+        }
+    }
 
-        // Force camera rotation to remain locked at broadcast angle
+    void LateUpdate()
+    {
+        Transform activeTarget = followPuck && puckTarget != null ? puckTarget : playerTarget;
+        if (activeTarget == null) return;
+
+        Vector3 desiredPos = activeTarget.position + offset;
+        transform.position = Vector3.Lerp(transform.position, desiredPos, smoothSpeed * Time.deltaTime);
+        transform.LookAt(activeTarget.position);
+    }
+
+    private bool SafeGetButtonDown(string buttonName)
+    {
+        if (string.IsNullOrEmpty(buttonName)) return false;
+        try
+        {
+            return Input.GetButtonDown(buttonName);
+        }
+        catch
+        {
+            return false;
+        }
     }
 }
