@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657826, g: 0.49641263, b: 0.57481676, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -3568,7 +3568,6 @@ MonoBehaviour:
   maxSideShift: 0.25
   smoothSpeed: 16
   isLeftHanded: 0
-  invertVitaVertical: 0
   horizontalAxis: Right Stick Horizontal
   verticalAxis: Right Stick Vertical
   allowArrowKeysFallback: 1
@@ -3724,6 +3723,34 @@ MeshFilter:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 762372697}
   m_Mesh: {fileID: 4300038, guid: b5a9bb2cd36ef25449c61b3c76a4b124, type: 3}
+--- !u!1 &763098469
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 763098470}
+  m_Layer: 0
+  m_Name: puckSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &763098470
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 763098469}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.209, y: 0.136, z: 0.254}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1041822465}
+  m_RootOrder: 83
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &814567559
 GameObject:
   m_ObjectHideFlags: 0
@@ -4273,7 +4300,6 @@ MonoBehaviour:
   maxSideShift: 0.25
   smoothSpeed: 16
   isLeftHanded: 0
-  invertVitaVertical: 0
   horizontalAxis: Right Stick Horizontal
   verticalAxis: Right Stick Vertical
   allowArrowKeysFallback: 1
@@ -4556,6 +4582,7 @@ Transform:
   - {fileID: 548539135}
   - {fileID: 698624074}
   - {fileID: 590594380}
+  - {fileID: 763098470}
   m_Father: {fileID: 0}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -6477,7 +6504,6 @@ MonoBehaviour:
   maxSideShift: 0.25
   smoothSpeed: 16
   isLeftHanded: 0
-  invertVitaVertical: 0
   horizontalAxis: Right Stick Horizontal
   verticalAxis: Right Stick Vertical
   allowArrowKeysFallback: 1
@@ -7478,6 +7504,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1656926782}
+  - component: {fileID: 1656926784}
+  - component: {fileID: 1656926783}
   m_Layer: 0
   m_Name: net_center
   m_TagString: Untagged
@@ -7498,6 +7526,44 @@ Transform:
   m_Father: {fileID: 1159822149}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1656926783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1656926781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c9d64cd585da9640976d31de6fa5980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  puckTag: Puck
+  puckRb: {fileID: 577994173}
+  puckCollider: {fileID: 577994172}
+  puckSpawnPoint: {fileID: 763098470}
+  requireKeyPressToReset: 1
+  postGoalDelay: 0.5
+  autoResetDelay: 1.5
+  freezePuckDuringGoal: 1
+  promptUIText: {fileID: 0}
+  promptMessage: Press X to reset the puck
+  resetKey: 120
+  showOnGUIFallback: 1
+  allCarriers: []
+  startingControlledPlayer: {fileID: 0}
+  allPlayers: []
+--- !u!65 &1656926784
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1656926781}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.5, y: 17.9, z: 11.68}
+  m_Center: {x: 0.45, y: 0, z: -0.38}
 --- !u!1 &1687788165
 GameObject:
   m_ObjectHideFlags: 0
@@ -7654,6 +7720,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1749017267}
+  - component: {fileID: 1749017269}
+  - component: {fileID: 1749017268}
   m_Layer: 0
   m_Name: net_center.001
   m_TagString: Untagged
@@ -7674,6 +7742,44 @@ Transform:
   m_Father: {fileID: 1009813201}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1749017268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1749017266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c9d64cd585da9640976d31de6fa5980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  puckTag: Puck
+  puckRb: {fileID: 577994173}
+  puckCollider: {fileID: 577994172}
+  puckSpawnPoint: {fileID: 763098470}
+  requireKeyPressToReset: 1
+  postGoalDelay: 0.5
+  autoResetDelay: 1.5
+  freezePuckDuringGoal: 1
+  promptUIText: {fileID: 0}
+  promptMessage: Press X to reset the puck
+  resetKey: 120
+  showOnGUIFallback: 1
+  allCarriers: []
+  startingControlledPlayer: {fileID: 0}
+  allPlayers: []
+--- !u!65 &1749017269
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1749017266}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.5, y: 17.9, z: 11.68}
+  m_Center: {x: 0.45, y: 0, z: -0.39}
 --- !u!1 &1754235042
 GameObject:
   m_ObjectHideFlags: 0

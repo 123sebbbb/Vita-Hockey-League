@@ -3484,6 +3484,74 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Audio.AudioPlayableOutput
 
+	//Start Registrations for type : UnityEngine.AudioChorusFilter
+
+		//System.Single UnityEngine.AudioChorusFilter::get_delay()
+		void Register_UnityEngine_AudioChorusFilter_get_delay();
+		Register_UnityEngine_AudioChorusFilter_get_delay();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_depth()
+		void Register_UnityEngine_AudioChorusFilter_get_depth();
+		Register_UnityEngine_AudioChorusFilter_get_depth();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_dryMix()
+		void Register_UnityEngine_AudioChorusFilter_get_dryMix();
+		Register_UnityEngine_AudioChorusFilter_get_dryMix();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_feedback()
+		void Register_UnityEngine_AudioChorusFilter_get_feedback();
+		Register_UnityEngine_AudioChorusFilter_get_feedback();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_rate()
+		void Register_UnityEngine_AudioChorusFilter_get_rate();
+		Register_UnityEngine_AudioChorusFilter_get_rate();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_wetMix1()
+		void Register_UnityEngine_AudioChorusFilter_get_wetMix1();
+		Register_UnityEngine_AudioChorusFilter_get_wetMix1();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_wetMix2()
+		void Register_UnityEngine_AudioChorusFilter_get_wetMix2();
+		Register_UnityEngine_AudioChorusFilter_get_wetMix2();
+
+		//System.Single UnityEngine.AudioChorusFilter::get_wetMix3()
+		void Register_UnityEngine_AudioChorusFilter_get_wetMix3();
+		Register_UnityEngine_AudioChorusFilter_get_wetMix3();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_delay(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_delay();
+		Register_UnityEngine_AudioChorusFilter_set_delay();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_depth(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_depth();
+		Register_UnityEngine_AudioChorusFilter_set_depth();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_dryMix(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_dryMix();
+		Register_UnityEngine_AudioChorusFilter_set_dryMix();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_feedback(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_feedback();
+		Register_UnityEngine_AudioChorusFilter_set_feedback();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_rate(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_rate();
+		Register_UnityEngine_AudioChorusFilter_set_rate();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_wetMix1(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_wetMix1();
+		Register_UnityEngine_AudioChorusFilter_set_wetMix1();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_wetMix2(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_wetMix2();
+		Register_UnityEngine_AudioChorusFilter_set_wetMix2();
+
+		//System.Void UnityEngine.AudioChorusFilter::set_wetMix3(System.Single)
+		void Register_UnityEngine_AudioChorusFilter_set_wetMix3();
+		Register_UnityEngine_AudioChorusFilter_set_wetMix3();
+
+	//End Registrations for type : UnityEngine.AudioChorusFilter
+
 	//Start Registrations for type : UnityEngine.AudioClip
 
 		//System.Boolean UnityEngine.AudioClip::GetData(System.Single[],System.Int32)
@@ -3627,74 +3695,6 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_AudioHighPassFilter_set_highpassResonanceQ();
 
 	//End Registrations for type : UnityEngine.AudioHighPassFilter
-
-	//Start Registrations for type : UnityEngine.AudioChorusFilter
-
-		//System.Single UnityEngine.AudioChorusFilter::get_delay()
-		void Register_UnityEngine_AudioChorusFilter_get_delay();
-		Register_UnityEngine_AudioChorusFilter_get_delay();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_depth()
-		void Register_UnityEngine_AudioChorusFilter_get_depth();
-		Register_UnityEngine_AudioChorusFilter_get_depth();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_dryMix()
-		void Register_UnityEngine_AudioChorusFilter_get_dryMix();
-		Register_UnityEngine_AudioChorusFilter_get_dryMix();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_feedback()
-		void Register_UnityEngine_AudioChorusFilter_get_feedback();
-		Register_UnityEngine_AudioChorusFilter_get_feedback();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_rate()
-		void Register_UnityEngine_AudioChorusFilter_get_rate();
-		Register_UnityEngine_AudioChorusFilter_get_rate();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_wetMix1()
-		void Register_UnityEngine_AudioChorusFilter_get_wetMix1();
-		Register_UnityEngine_AudioChorusFilter_get_wetMix1();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_wetMix2()
-		void Register_UnityEngine_AudioChorusFilter_get_wetMix2();
-		Register_UnityEngine_AudioChorusFilter_get_wetMix2();
-
-		//System.Single UnityEngine.AudioChorusFilter::get_wetMix3()
-		void Register_UnityEngine_AudioChorusFilter_get_wetMix3();
-		Register_UnityEngine_AudioChorusFilter_get_wetMix3();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_delay(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_delay();
-		Register_UnityEngine_AudioChorusFilter_set_delay();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_depth(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_depth();
-		Register_UnityEngine_AudioChorusFilter_set_depth();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_dryMix(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_dryMix();
-		Register_UnityEngine_AudioChorusFilter_set_dryMix();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_feedback(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_feedback();
-		Register_UnityEngine_AudioChorusFilter_set_feedback();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_rate(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_rate();
-		Register_UnityEngine_AudioChorusFilter_set_rate();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_wetMix1(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_wetMix1();
-		Register_UnityEngine_AudioChorusFilter_set_wetMix1();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_wetMix2(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_wetMix2();
-		Register_UnityEngine_AudioChorusFilter_set_wetMix2();
-
-		//System.Void UnityEngine.AudioChorusFilter::set_wetMix3(System.Single)
-		void Register_UnityEngine_AudioChorusFilter_set_wetMix3();
-		Register_UnityEngine_AudioChorusFilter_set_wetMix3();
-
-	//End Registrations for type : UnityEngine.AudioChorusFilter
 
 	//Start Registrations for type : UnityEngine.AudioListener
 
@@ -5835,6 +5835,186 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_CapsuleCollider2D_get_direction();
 
 	//End Registrations for type : UnityEngine.CapsuleCollider2D
+
+	//Start Registrations for type : UnityEngine.CharacterController
+
+		//System.Boolean UnityEngine.CharacterController::SimpleMove_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_SimpleMove_Injected();
+		Register_UnityEngine_CharacterController_SimpleMove_Injected();
+
+		//System.Boolean UnityEngine.CharacterController::get_detectCollisions()
+		void Register_UnityEngine_CharacterController_get_detectCollisions();
+		Register_UnityEngine_CharacterController_get_detectCollisions();
+
+		//System.Boolean UnityEngine.CharacterController::get_enableOverlapRecovery()
+		void Register_UnityEngine_CharacterController_get_enableOverlapRecovery();
+		Register_UnityEngine_CharacterController_get_enableOverlapRecovery();
+
+		//System.Boolean UnityEngine.CharacterController::get_isGrounded()
+		void Register_UnityEngine_CharacterController_get_isGrounded();
+		Register_UnityEngine_CharacterController_get_isGrounded();
+
+		//System.Single UnityEngine.CharacterController::get_height()
+		void Register_UnityEngine_CharacterController_get_height();
+		Register_UnityEngine_CharacterController_get_height();
+
+		//System.Single UnityEngine.CharacterController::get_minMoveDistance()
+		void Register_UnityEngine_CharacterController_get_minMoveDistance();
+		Register_UnityEngine_CharacterController_get_minMoveDistance();
+
+		//System.Single UnityEngine.CharacterController::get_radius()
+		void Register_UnityEngine_CharacterController_get_radius();
+		Register_UnityEngine_CharacterController_get_radius();
+
+		//System.Single UnityEngine.CharacterController::get_skinWidth()
+		void Register_UnityEngine_CharacterController_get_skinWidth();
+		Register_UnityEngine_CharacterController_get_skinWidth();
+
+		//System.Single UnityEngine.CharacterController::get_slopeLimit()
+		void Register_UnityEngine_CharacterController_get_slopeLimit();
+		Register_UnityEngine_CharacterController_get_slopeLimit();
+
+		//System.Single UnityEngine.CharacterController::get_stepOffset()
+		void Register_UnityEngine_CharacterController_get_stepOffset();
+		Register_UnityEngine_CharacterController_get_stepOffset();
+
+		//System.Void UnityEngine.CharacterController::get_center_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_get_center_Injected();
+		Register_UnityEngine_CharacterController_get_center_Injected();
+
+		//System.Void UnityEngine.CharacterController::get_velocity_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_get_velocity_Injected();
+		Register_UnityEngine_CharacterController_get_velocity_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_center_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_set_center_Injected();
+		Register_UnityEngine_CharacterController_set_center_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_detectCollisions(System.Boolean)
+		void Register_UnityEngine_CharacterController_set_detectCollisions();
+		Register_UnityEngine_CharacterController_set_detectCollisions();
+
+		//System.Void UnityEngine.CharacterController::set_enableOverlapRecovery(System.Boolean)
+		void Register_UnityEngine_CharacterController_set_enableOverlapRecovery();
+		Register_UnityEngine_CharacterController_set_enableOverlapRecovery();
+
+		//System.Void UnityEngine.CharacterController::set_height(System.Single)
+		void Register_UnityEngine_CharacterController_set_height();
+		Register_UnityEngine_CharacterController_set_height();
+
+		//System.Void UnityEngine.CharacterController::set_minMoveDistance(System.Single)
+		void Register_UnityEngine_CharacterController_set_minMoveDistance();
+		Register_UnityEngine_CharacterController_set_minMoveDistance();
+
+		//System.Void UnityEngine.CharacterController::set_radius(System.Single)
+		void Register_UnityEngine_CharacterController_set_radius();
+		Register_UnityEngine_CharacterController_set_radius();
+
+		//System.Void UnityEngine.CharacterController::set_skinWidth(System.Single)
+		void Register_UnityEngine_CharacterController_set_skinWidth();
+		Register_UnityEngine_CharacterController_set_skinWidth();
+
+		//System.Void UnityEngine.CharacterController::set_slopeLimit(System.Single)
+		void Register_UnityEngine_CharacterController_set_slopeLimit();
+		Register_UnityEngine_CharacterController_set_slopeLimit();
+
+		//System.Void UnityEngine.CharacterController::set_stepOffset(System.Single)
+		void Register_UnityEngine_CharacterController_set_stepOffset();
+		Register_UnityEngine_CharacterController_set_stepOffset();
+
+		//UnityEngine.CollisionFlags UnityEngine.CharacterController::Move_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_Move_Injected();
+		Register_UnityEngine_CharacterController_Move_Injected();
+
+		//UnityEngine.CollisionFlags UnityEngine.CharacterController::get_collisionFlags()
+		void Register_UnityEngine_CharacterController_get_collisionFlags();
+		Register_UnityEngine_CharacterController_get_collisionFlags();
+
+	//End Registrations for type : UnityEngine.CharacterController
+
+	//Start Registrations for type : UnityEngine.CharacterJoint
+
+		//System.Boolean UnityEngine.CharacterJoint::get_enableProjection()
+		void Register_UnityEngine_CharacterJoint_get_enableProjection();
+		Register_UnityEngine_CharacterJoint_get_enableProjection();
+
+		//System.Single UnityEngine.CharacterJoint::get_projectionAngle()
+		void Register_UnityEngine_CharacterJoint_get_projectionAngle();
+		Register_UnityEngine_CharacterJoint_get_projectionAngle();
+
+		//System.Single UnityEngine.CharacterJoint::get_projectionDistance()
+		void Register_UnityEngine_CharacterJoint_get_projectionDistance();
+		Register_UnityEngine_CharacterJoint_get_projectionDistance();
+
+		//System.Void UnityEngine.CharacterJoint::get_highTwistLimit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_lowTwistLimit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swing1Limit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
+		Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swing2Limit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
+		Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swingAxis_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
+		Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swingLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_twistLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_enableProjection(System.Boolean)
+		void Register_UnityEngine_CharacterJoint_set_enableProjection();
+		Register_UnityEngine_CharacterJoint_set_enableProjection();
+
+		//System.Void UnityEngine.CharacterJoint::set_highTwistLimit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_lowTwistLimit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_projectionAngle(System.Single)
+		void Register_UnityEngine_CharacterJoint_set_projectionAngle();
+		Register_UnityEngine_CharacterJoint_set_projectionAngle();
+
+		//System.Void UnityEngine.CharacterJoint::set_projectionDistance(System.Single)
+		void Register_UnityEngine_CharacterJoint_set_projectionDistance();
+		Register_UnityEngine_CharacterJoint_set_projectionDistance();
+
+		//System.Void UnityEngine.CharacterJoint::set_swing1Limit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
+		Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swing2Limit_Injected(UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
+		Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swingAxis_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
+		Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swingLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_twistLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
+
+	//End Registrations for type : UnityEngine.CharacterJoint
 
 	//Start Registrations for type : UnityEngine.CircleCollider2D
 
@@ -10603,186 +10783,6 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_HumanTrait_get_MuscleName();
 
 	//End Registrations for type : UnityEngine.HumanTrait
-
-	//Start Registrations for type : UnityEngine.CharacterController
-
-		//System.Boolean UnityEngine.CharacterController::SimpleMove_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterController_SimpleMove_Injected();
-		Register_UnityEngine_CharacterController_SimpleMove_Injected();
-
-		//System.Boolean UnityEngine.CharacterController::get_detectCollisions()
-		void Register_UnityEngine_CharacterController_get_detectCollisions();
-		Register_UnityEngine_CharacterController_get_detectCollisions();
-
-		//System.Boolean UnityEngine.CharacterController::get_enableOverlapRecovery()
-		void Register_UnityEngine_CharacterController_get_enableOverlapRecovery();
-		Register_UnityEngine_CharacterController_get_enableOverlapRecovery();
-
-		//System.Boolean UnityEngine.CharacterController::get_isGrounded()
-		void Register_UnityEngine_CharacterController_get_isGrounded();
-		Register_UnityEngine_CharacterController_get_isGrounded();
-
-		//System.Single UnityEngine.CharacterController::get_height()
-		void Register_UnityEngine_CharacterController_get_height();
-		Register_UnityEngine_CharacterController_get_height();
-
-		//System.Single UnityEngine.CharacterController::get_minMoveDistance()
-		void Register_UnityEngine_CharacterController_get_minMoveDistance();
-		Register_UnityEngine_CharacterController_get_minMoveDistance();
-
-		//System.Single UnityEngine.CharacterController::get_radius()
-		void Register_UnityEngine_CharacterController_get_radius();
-		Register_UnityEngine_CharacterController_get_radius();
-
-		//System.Single UnityEngine.CharacterController::get_skinWidth()
-		void Register_UnityEngine_CharacterController_get_skinWidth();
-		Register_UnityEngine_CharacterController_get_skinWidth();
-
-		//System.Single UnityEngine.CharacterController::get_slopeLimit()
-		void Register_UnityEngine_CharacterController_get_slopeLimit();
-		Register_UnityEngine_CharacterController_get_slopeLimit();
-
-		//System.Single UnityEngine.CharacterController::get_stepOffset()
-		void Register_UnityEngine_CharacterController_get_stepOffset();
-		Register_UnityEngine_CharacterController_get_stepOffset();
-
-		//System.Void UnityEngine.CharacterController::get_center_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterController_get_center_Injected();
-		Register_UnityEngine_CharacterController_get_center_Injected();
-
-		//System.Void UnityEngine.CharacterController::get_velocity_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterController_get_velocity_Injected();
-		Register_UnityEngine_CharacterController_get_velocity_Injected();
-
-		//System.Void UnityEngine.CharacterController::set_center_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterController_set_center_Injected();
-		Register_UnityEngine_CharacterController_set_center_Injected();
-
-		//System.Void UnityEngine.CharacterController::set_detectCollisions(System.Boolean)
-		void Register_UnityEngine_CharacterController_set_detectCollisions();
-		Register_UnityEngine_CharacterController_set_detectCollisions();
-
-		//System.Void UnityEngine.CharacterController::set_enableOverlapRecovery(System.Boolean)
-		void Register_UnityEngine_CharacterController_set_enableOverlapRecovery();
-		Register_UnityEngine_CharacterController_set_enableOverlapRecovery();
-
-		//System.Void UnityEngine.CharacterController::set_height(System.Single)
-		void Register_UnityEngine_CharacterController_set_height();
-		Register_UnityEngine_CharacterController_set_height();
-
-		//System.Void UnityEngine.CharacterController::set_minMoveDistance(System.Single)
-		void Register_UnityEngine_CharacterController_set_minMoveDistance();
-		Register_UnityEngine_CharacterController_set_minMoveDistance();
-
-		//System.Void UnityEngine.CharacterController::set_radius(System.Single)
-		void Register_UnityEngine_CharacterController_set_radius();
-		Register_UnityEngine_CharacterController_set_radius();
-
-		//System.Void UnityEngine.CharacterController::set_skinWidth(System.Single)
-		void Register_UnityEngine_CharacterController_set_skinWidth();
-		Register_UnityEngine_CharacterController_set_skinWidth();
-
-		//System.Void UnityEngine.CharacterController::set_slopeLimit(System.Single)
-		void Register_UnityEngine_CharacterController_set_slopeLimit();
-		Register_UnityEngine_CharacterController_set_slopeLimit();
-
-		//System.Void UnityEngine.CharacterController::set_stepOffset(System.Single)
-		void Register_UnityEngine_CharacterController_set_stepOffset();
-		Register_UnityEngine_CharacterController_set_stepOffset();
-
-		//UnityEngine.CollisionFlags UnityEngine.CharacterController::Move_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterController_Move_Injected();
-		Register_UnityEngine_CharacterController_Move_Injected();
-
-		//UnityEngine.CollisionFlags UnityEngine.CharacterController::get_collisionFlags()
-		void Register_UnityEngine_CharacterController_get_collisionFlags();
-		Register_UnityEngine_CharacterController_get_collisionFlags();
-
-	//End Registrations for type : UnityEngine.CharacterController
-
-	//Start Registrations for type : UnityEngine.CharacterJoint
-
-		//System.Boolean UnityEngine.CharacterJoint::get_enableProjection()
-		void Register_UnityEngine_CharacterJoint_get_enableProjection();
-		Register_UnityEngine_CharacterJoint_get_enableProjection();
-
-		//System.Single UnityEngine.CharacterJoint::get_projectionAngle()
-		void Register_UnityEngine_CharacterJoint_get_projectionAngle();
-		Register_UnityEngine_CharacterJoint_get_projectionAngle();
-
-		//System.Single UnityEngine.CharacterJoint::get_projectionDistance()
-		void Register_UnityEngine_CharacterJoint_get_projectionDistance();
-		Register_UnityEngine_CharacterJoint_get_projectionDistance();
-
-		//System.Void UnityEngine.CharacterJoint::get_highTwistLimit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
-		Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_lowTwistLimit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
-		Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_swing1Limit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
-		Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_swing2Limit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
-		Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_swingAxis_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
-		Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_swingLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
-		void Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
-		Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::get_twistLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
-		void Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
-		Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_enableProjection(System.Boolean)
-		void Register_UnityEngine_CharacterJoint_set_enableProjection();
-		Register_UnityEngine_CharacterJoint_set_enableProjection();
-
-		//System.Void UnityEngine.CharacterJoint::set_highTwistLimit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
-		Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_lowTwistLimit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
-		Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_projectionAngle(System.Single)
-		void Register_UnityEngine_CharacterJoint_set_projectionAngle();
-		Register_UnityEngine_CharacterJoint_set_projectionAngle();
-
-		//System.Void UnityEngine.CharacterJoint::set_projectionDistance(System.Single)
-		void Register_UnityEngine_CharacterJoint_set_projectionDistance();
-		Register_UnityEngine_CharacterJoint_set_projectionDistance();
-
-		//System.Void UnityEngine.CharacterJoint::set_swing1Limit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
-		Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_swing2Limit_Injected(UnityEngine.SoftJointLimit&)
-		void Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
-		Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_swingAxis_Injected(UnityEngine.Vector3&)
-		void Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
-		Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_swingLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
-		void Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
-		Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
-
-		//System.Void UnityEngine.CharacterJoint::set_twistLimitSpring_Injected(UnityEngine.SoftJointLimitSpring&)
-		void Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
-		Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
-
-	//End Registrations for type : UnityEngine.CharacterJoint
 
 	//Start Registrations for type : UnityEngine.ImageConversion
 

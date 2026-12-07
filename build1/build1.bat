@@ -1,0 +1,1 @@
+psp2run /console:all /log:"build1.log" /fsroot . /elf "build1.self"

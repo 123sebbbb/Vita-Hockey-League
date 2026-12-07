@@ -125,4 +125,10 @@ public class PuckCarrier : MonoBehaviour
         }
         ignoredPasserCollisions = ignore;
     }
+    public void ForceClearPuck()
+    {
+        HasPuck = false;
+        releaseTimer = 0f;
+        SetPasserCollisionIgnored(false);
+    }
 }
