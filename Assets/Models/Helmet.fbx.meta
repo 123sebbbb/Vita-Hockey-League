@@ -1,0 +1,217 @@
+fileFormatVersion: 2
+guid: dde3c1f7de937b94890e3acf2d64dcfb
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: _0
+    100002: _1
+    100004: _10
+    100006: _11
+    100008: _12
+    100010: _13
+    100012: _14
+    100014: _2
+    100016: _3
+    100018: _4
+    100020: _5
+    100022: _6
+    100024: _7
+    100026: _8
+    100028: _9
+    100030: GLTF_SceneRootNode
+    100032: //RootNode
+    100034: Object_10
+    100036: Object_12
+    100038: Object_14
+    100040: Object_16
+    100042: Object_18
+    100044: Object_20
+    100046: Object_22
+    100048: Object_23
+    100050: Object_25
+    100052: Object_27
+    100054: Object_29
+    100056: Object_31
+    100058: Object_33
+    100060: Object_4
+    100062: Object_6
+    100064: Object_8
+    100066: root
+    400000: _0
+    400002: _1
+    400004: _10
+    400006: _11
+    400008: _12
+    400010: _13
+    400012: _14
+    400014: _2
+    400016: _3
+    400018: _4
+    400020: _5
+    400022: _6
+    400024: _7
+    400026: _8
+    400028: _9
+    400030: GLTF_SceneRootNode
+    400032: //RootNode
+    400034: Object_10
+    400036: Object_12
+    400038: Object_14
+    400040: Object_16
+    400042: Object_18
+    400044: Object_20
+    400046: Object_22
+    400048: Object_23
+    400050: Object_25
+    400052: Object_27
+    400054: Object_29
+    400056: Object_31
+    400058: Object_33
+    400060: Object_4
+    400062: Object_6
+    400064: Object_8
+    400066: root
+    2100000: material_0
+    2100002: material_1
+    2100004: material_10
+    2100006: material_11
+    2100008: material_12
+    2100010: material_13
+    2100012: material_2
+    2100014: material_3
+    2100016: material_4
+    2100018: material_5
+    2100020: material_6
+    2100022: material_7
+    2100024: material_8
+    2100026: material_9
+    2300000: Object_10
+    2300002: Object_12
+    2300004: Object_14
+    2300006: Object_16
+    2300008: Object_18
+    2300010: Object_20
+    2300012: Object_22
+    2300014: Object_23
+    2300016: Object_25
+    2300018: Object_27
+    2300020: Object_29
+    2300022: Object_31
+    2300024: Object_33
+    2300026: Object_4
+    2300028: Object_6
+    2300030: Object_8
+    3300000: Object_10
+    3300002: Object_12
+    3300004: Object_14
+    3300006: Object_16
+    3300008: Object_18
+    3300010: Object_20
+    3300012: Object_22
+    3300014: Object_23
+    3300016: Object_25
+    3300018: Object_27
+    3300020: Object_29
+    3300022: Object_31
+    3300024: Object_33
+    3300026: Object_4
+    3300028: Object_6
+    3300030: Object_8
+    4300000: Object_4
+    4300002: Object_6
+    4300004: Object_25
+    4300006: Object_27
+    4300008: Object_29
+    4300010: Object_31
+    4300012: Object_33
+    4300014: Object_8
+    4300016: Object_10
+    4300018: Object_12
+    4300020: Object_14
+    4300022: Object_16
+    4300024: Object_18
+    4300026: Object_20
+    4300028: Object_22
+    4300030: Object_23
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

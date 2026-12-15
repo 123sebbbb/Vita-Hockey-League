@@ -36,12 +36,12 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
         m_Texture: {fileID: 0}
-        m_Scale: {x: 0.9, y: 1.85}
-        m_Offset: {x: -0.97, y: -0.43}
+        m_Scale: {x: 1, y: 2}
+        m_Offset: {x: 1.01, y: 0.5}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: 17e227598d2cdb44a95cbcfbcb749d35, type: 3}
-        m_Scale: {x: 0.9, y: 1.85}
-        m_Offset: {x: -0.97, y: -0.43}
+        m_Scale: {x: 1, y: 2}
+        m_Offset: {x: 1.01, y: 0.5}
     - _MetallicGlossMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
